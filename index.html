@@ -741,6 +741,10 @@ function renderInfo(){
         <dt>${tx("ที่อยู่ (JP)","Address (JP)")}</dt><dd lang="ja">${esc(HOTEL.addrJp)}</dd>
         <dt>${tx("โทร","Phone")}</dt><dd><a href="tel:+81351553811">${esc(HOTEL.tel)}</a> <span style="color:var(--muted)">(${tx("จากเบอร์ต่างประเทศ","from a non-JP number")} ${esc(HOTEL.telIntl)})</span></dd>
         <dt>${tx("อีเมล","Email")}</dt><dd><a href="mailto:${esc(HOTEL.email)}">${esc(HOTEL.email)}</a></dd>
+        <dt>${tx("ห้อง","Room")}</dt><dd>${tx("1 ห้อง เตียงใหญ่ ปลอดบุหรี่ · ผู้ใหญ่ 2 คน","1 room, large bed, non-smoking · 2 adults")}</dd>
+        <dt>${tx("เช็คอิน / เอาท์","Check-in / out")}</dt><dd>${tx("15:00 / 12:00 (โปรฯ Long Stay เช็คเอาท์เที่ยงได้)","15:00 / 12:00 (Long Stay deal includes noon check-out)")}</dd>
+        <dt>${tx("สิทธิ์","Perks")}</dt><dd>${tx("กาแฟและชา · WiFi ฟรี · เช็คเอาท์สาย · เช็คอินด่วน · ขอฝากกระเป๋าไว้ในใบจองแล้ว","Coffee & tea · free WiFi · late check-out · express check-in · luggage storage requested in the booking")}</dd>
+        <dt>${tx("จองผ่าน","Booked via")}</dt><dd>${tx("Agoda · ยกเลิกฟรีก่อน 2 Dec 2026 · เช็คอินใช้พาสปอร์ตชื่อเดียวกับผู้จอง","Agoda · free cancellation before 2 Dec 2026 · check in with the passport matching the booking name")}</dd>
       </dl>
       <div class="acts">
         <button type="button" data-copy="name">${tx("📋 คัดลอกชื่อ","📋 Copy name")}</button>
